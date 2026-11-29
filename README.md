@@ -90,9 +90,7 @@ Lite gives you voice + subtitles + render. **Pro automates the entire faceless c
 | One-click installers (`install.bat`, `setup.sh`, `Dockerfile`) | — | ✅ |
 | 24 production scripts, autonomous daily runner | — | ✅ |
 
-👉 **[Get Faceless AI Video Factory Pro](https://gumroad.com/l/YOUR_PRODUCT_LINK)** — one-time purchase, lifetime updates for v1.x.
-
-<!-- Replace https://gumroad.com/l/YOUR_PRODUCT_LINK with live product URL when storefront goes live -->
+👉 **[Get Faceless AI Video Factory Pro](https://tuaniverse764.gumroad.com/l/faceless-ai-video-factory-pro)** — one-time purchase, lifetime updates for v1.x.
 
 ---
 
