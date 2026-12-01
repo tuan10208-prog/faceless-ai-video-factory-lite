@@ -1,13 +1,28 @@
-# Faceless AI Video Factory — Lite (Free & Open Source)
+# Stop Paying $60–$90/Month for Faceless Video SaaS. Own the Full Python Pipeline for $49 Once.
 
-**Turn any text into a narrated, subtitled vertical video (1080×1920) in one command.**
-100% local voice with [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) — no API key, no subscription, no cloud.
+**Self-hosted, BYOK video automation that runs on your own machine — start with this free MIT Lite CLI (100% offline [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) voice + timed subtitles + FFmpeg 1080×1920 render), or upgrade to the full 24-script Pro factory with a deterministic `GOLD_PASS >= 90/100` QA Gate and automated publishing.**
+
+Built for solo creators and technical builders tired of cloud credit limits, generic templates, and spending 40+ hours debugging brittle FFmpeg scripts.
+
+👉 **[Try Lite Free ($0, MIT) — Render Your First Video in 2 Minutes](#quick-start-0-local-run--2-minutes)**
+👉 **[Get Pro Source Code ($49 Once — Lifetime v1.x Updates)](https://tuaniverse764.gumroad.com/l/faceless-ai-video-factory-pro)**
 
 ![Faceless AI Video Factory Lite Demo](assets/demo_preview.gif)
 
 ```
 Text  ──►  Kokoro local voice  ──►  Timed subtitles  ──►  FFmpeg  ──►  lite_demo.mp4
 ```
+
+### 1-Year Cost Comparison: Cloud Video Stack vs. Faceless Factory Pro
+
+| Cost & Control | Cloud SaaS Stack (InVideo AI / Fliki / Pictory + ElevenLabs) | DIY Prompted Script | Faceless AI Video Factory Pro (BYOK) |
+|---|---|---|---|
+| **Year-1 Software Cost** | **$720 – $1,080 / year** ($60–$90/mo recurring) | $0 upfront + **40+ hrs debugging** | **$49 one-time** (you own the code) |
+| **Voiceover Cost** | Monthly character/minute caps | API fees or brittle local setup | **$0** (offline Kokoro-ONNX 82M on CPU) |
+| **Pre-Upload Quality Control** | Manual review required | None (uploads frozen/clipped clips) | **Automated `GOLD_PASS >= 90/100` + 7 `VETO` gates** |
+| **Subtitle & Audio Mastering** | Basic templates | Manual FFmpeg tuning | **Measured `.ass` timing (`MarginV >= 260`) + EBU R128 2-pass** |
+| **Long-Form & Scheduling** | Higher tier required | Build from scratch | **Included** (YT Shorts, FB Reels, 16:9 compiler, Telegram bot) |
+| **Vendor Lock-In** | Account & credit limits | None | **Zero** (24 readable Python scripts + `Dockerfile`) |
 
 > ⭐ If this saves you time, please star the repo — it helps other creators find it.
 
@@ -76,7 +91,7 @@ Environment overrides: `KOKORO_MODEL_DIR`, `KOKORO_VOICE`, `KOKORO_SPEED`, `FFMP
 
 Lite gives you voice + subtitles + render. **Pro automates the entire faceless channel:**
 
-| Capability | Lite (Free) | Pro ($49–$99) |
+| Capability | Lite (Free) | Pro ($49 once) |
 |---|:---:|:---:|
 | Local Kokoro voice + subtitles + FFmpeg render | ✅ | ✅ |
 | Viral trend scouting | — | ✅ |
@@ -102,7 +117,7 @@ Lite gives you voice + subtitles + render. **Pro automates the entire faceless c
 
 **Can I use the videos commercially?** The code is MIT. Check the Kokoro model license and the rules of each platform you publish on.
 
-**Do you offer setup help?** Lite and Pro are self-hosted source code. Please use the README and GitHub Issues — no 1-on-1 setup support is provided.
+**Do you offer setup help?** Both Lite and Pro are built to be 100% self-serve — no 1-on-1 calls needed. Test Lite ($0, MIT) locally in 2 minutes to confirm everything runs on your hardware; Pro ships with one-click installers (`install.bat`, `setup.sh`, `Dockerfile`), `--dry-run` / `selftest_gold_pass.py` self-verification, and troubleshooting via GitHub Issues.
 
 ## License
 
